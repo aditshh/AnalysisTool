@@ -43,8 +43,6 @@
             this.pathSelector = new System.Windows.Forms.Button();
             this.resFilesGenTextLabel = new System.Windows.Forms.Label();
             this.resFileGeneratedLabel = new System.Windows.Forms.Label();
-            this.pageCountTextBox = new System.Windows.Forms.TextBox();
-            this.pageCountLabel = new System.Windows.Forms.Label();
             this.resFolderPathLabel = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.resFolderPathTextLabel = new System.Windows.Forms.Label();
@@ -52,6 +50,7 @@
             this.resTableNameTextLabel = new System.Windows.Forms.Label();
             this.resRecProcessedTextLabel = new System.Windows.Forms.Label();
             this.resRecordProcessedLabel = new System.Windows.Forms.Label();
+            this.infoLabelText = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // folderpathLabel
@@ -60,9 +59,9 @@
             this.folderpathLabel.Location = new System.Drawing.Point(60, 89);
             this.folderpathLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.folderpathLabel.Name = "folderpathLabel";
-            this.folderpathLabel.Size = new System.Drawing.Size(99, 20);
+            this.folderpathLabel.Size = new System.Drawing.Size(105, 20);
             this.folderpathLabel.TabIndex = 0;
-            this.folderpathLabel.Text = "Folder Path :";
+            this.folderpathLabel.Text = "*Folder Path :";
             // 
             // tableLabel
             // 
@@ -70,9 +69,9 @@
             this.tableLabel.Location = new System.Drawing.Point(54, 129);
             this.tableLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.tableLabel.Name = "tableLabel";
-            this.tableLabel.Size = new System.Drawing.Size(102, 20);
+            this.tableLabel.Size = new System.Drawing.Size(108, 20);
             this.tableLabel.TabIndex = 1;
-            this.tableLabel.Text = "Table Name :";
+            this.tableLabel.Text = "*Table Name :";
             // 
             // progressBar
             // 
@@ -190,24 +189,6 @@
             this.resFileGeneratedLabel.TabIndex = 14;
             this.resFileGeneratedLabel.Text = "Files Generated :";
             // 
-            // pageCountTextBox
-            // 
-            this.pageCountTextBox.Location = new System.Drawing.Point(174, 209);
-            this.pageCountTextBox.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.pageCountTextBox.Name = "pageCountTextBox";
-            this.pageCountTextBox.Size = new System.Drawing.Size(264, 26);
-            this.pageCountTextBox.TabIndex = 16;
-            // 
-            // pageCountLabel
-            // 
-            this.pageCountLabel.AutoSize = true;
-            this.pageCountLabel.Location = new System.Drawing.Point(57, 209);
-            this.pageCountLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.pageCountLabel.Name = "pageCountLabel";
-            this.pageCountLabel.Size = new System.Drawing.Size(101, 20);
-            this.pageCountLabel.TabIndex = 17;
-            this.pageCountLabel.Text = "Page Count :";
-            // 
             // resFolderPathLabel
             // 
             this.resFolderPathLabel.AutoSize = true;
@@ -278,11 +259,21 @@
             this.resRecordProcessedLabel.TabIndex = 23;
             this.resRecordProcessedLabel.Text = "Records Processed :";
             // 
+            // infoLabelText
+            // 
+            this.infoLabelText.AutoSize = true;
+            this.infoLabelText.Location = new System.Drawing.Point(170, 210);
+            this.infoLabelText.Name = "infoLabelText";
+            this.infoLabelText.Size = new System.Drawing.Size(201, 20);
+            this.infoLabelText.TabIndex = 25;
+            this.infoLabelText.Text = "Default Batch Size is 1000.";
+            // 
             // AnalysisTool
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(579, 655);
+            this.Controls.Add(this.infoLabelText);
             this.Controls.Add(this.resRecProcessedTextLabel);
             this.Controls.Add(this.resRecordProcessedLabel);
             this.Controls.Add(this.resTableNameTextLabel);
@@ -290,8 +281,6 @@
             this.Controls.Add(this.resFolderPathTextLabel);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.resFolderPathLabel);
-            this.Controls.Add(this.pageCountTextBox);
-            this.Controls.Add(this.pageCountLabel);
             this.Controls.Add(this.resFilesGenTextLabel);
             this.Controls.Add(this.resFileGeneratedLabel);
             this.Controls.Add(this.pathSelector);
@@ -331,8 +320,6 @@
         private System.Windows.Forms.Button pathSelector;
         private System.Windows.Forms.Label resFilesGenTextLabel;
         private System.Windows.Forms.Label resFileGeneratedLabel;
-        private System.Windows.Forms.TextBox pageCountTextBox;
-        private System.Windows.Forms.Label pageCountLabel;
         private System.Windows.Forms.Label resFolderPathLabel;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label resFolderPathTextLabel;
@@ -340,6 +327,7 @@
         private System.Windows.Forms.Label resTableNameTextLabel;
         private System.Windows.Forms.Label resRecProcessedTextLabel;
         private System.Windows.Forms.Label resRecordProcessedLabel;
+        private System.Windows.Forms.Label infoLabelText;
     }
 }
 
